@@ -306,6 +306,3 @@ FREIGHTWISE adheres to strict standards of transparency:
 
 ---
 
-## 👥 Contributors & Acknowledgements
-
-Designed and built for final-year engineering evaluation, technical interviews, and maritime logistics research.
