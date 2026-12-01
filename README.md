@@ -22,6 +22,9 @@
 5. **Simulating Supply-Chain Shocks** (geopolitical chokepoint closures, monsoonal delays, canal blockages) with truthful net economic benefit evaluation.
 
 ---
+Live Application:
+- Frontend (Netlify): https://freightwise-maritime.netlify.app/
+- Backend API (Render): https://freightwise-backend-hg22.onrender.com
 
 ## 🏛️ System Architecture
 
