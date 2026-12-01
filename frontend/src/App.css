@@ -1,0 +1,42 @@
+.app-bg {
+  background-color: #0d1117;
+}
+
+/* Precision controls adhering to 4px grid and nested radius */
+.input-select {
+  @apply w-full bg-[#131722] border border-hairline rounded-lg px-3 py-2 text-sm text-frost
+    focus:outline-none focus:ring-1 focus:ring-sky-500 focus:border-sky-500 appearance-none
+    transition-colors duration-150;
+}
+.input-field {
+  @apply w-full bg-[#131722] border border-hairline rounded-lg px-3 py-2 text-sm text-frost font-mono
+    focus:outline-none focus:ring-1 focus:ring-sky-500 focus:border-sky-500
+    transition-colors duration-150;
+}
+.field-hint {
+  @apply block mt-1 text-xs text-mist;
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  animation: ticker 45s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0.02) 25%, rgba(255,255,255,0.06) 50%, rgba(255,255,255,0.02) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 2s ease-in-out infinite;
+}
