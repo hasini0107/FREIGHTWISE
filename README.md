@@ -22,6 +22,9 @@
 5. **Simulating Supply-Chain Shocks** (geopolitical chokepoint closures, monsoonal delays, canal blockages) with truthful net economic benefit evaluation.
 
 ---
+Live Demo:
+Frontend:https://freight-wise.netlify.app
+Backend:https://freightwise-backend-qr7c.onrender.com
 
 ## 🏛️ System Architecture
 
@@ -349,8 +352,4 @@ FREIGHTWISE adheres to strict standards of transparency:
 3. **No Fabricated Satellite Feeds**: Fleet tracking is clearly designated as a prototype fleet registry rather than a live satellite AIS feed.
 4. **Reproducible Machine Learning**: Model evaluation reports out-of-sample holdout performance against naive and historical-mean baselines; interval coverage is measured on data disjoint from calibration.
 
----
-
-## 👥 Contributors & Acknowledgements
-
-Designed and built for final-year engineering evaluation, technical interviews, and maritime logistics research.
+--
