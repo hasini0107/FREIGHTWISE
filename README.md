@@ -23,9 +23,9 @@
 
 ---
 Live Demo:
--> Frontend: https://freight-wise.netlify.app
--> Backend: https://freightwise-backend-qr7c.onrender.com
--> GitHub repository: https://github.com/hasini0107/FREIGHTWISE
+- Frontend: https://freight-wise.netlify.app
+- Backend: https://freightwise-backend-qr7c.onrender.com
+- GitHub repository: https://github.com/hasini0107/FREIGHTWISE
 
 ## 🏛️ System Architecture
 
