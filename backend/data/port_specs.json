@@ -1,0 +1,135 @@
+{
+  "_comment": "SINGLE SOURCE OF TRUTH for port and vessel-class physical specifications. Edit ONLY this file, then run `python scripts/sync_specs.py` (from backend/) to refresh the README table, generated CSVs and the frontend copy. tests/test_spec_consistency.py fails if anything drifts.",
+  "ukc_margin_m": 0.5,
+  "ports": {
+    "Paradip": {
+      "port": "Paradip Port",
+      "state": "Odisha",
+      "draft": 10.5,
+      "max_loa": 260.0,
+      "max_beam": 40.0,
+      "berth_count": 8,
+      "max_vessels_at_port": 8,
+      "capacity": 200000,
+      "tidal_restriction": true,
+      "handling_type": "Mechanized Coal & Iron Ore Berths",
+      "restrictions_note": "Draft restricted to 10.5m CD; tidal assistance required for vessels > 10.0m draft. Capesize requires offshore lightering."
+    },
+    "Visakhapatnam": {
+      "port": "Visakhapatnam Port (Vizag)",
+      "state": "Andhra Pradesh",
+      "draft": 11.5,
+      "max_loa": 280.0,
+      "max_beam": 45.0,
+      "berth_count": 10,
+      "max_vessels_at_port": 10,
+      "capacity": 250000,
+      "tidal_restriction": false,
+      "handling_type": "Inner Harbor Panamax / Outer Deepwater Berths",
+      "restrictions_note": "Inner harbor 11.5m draft, outer deepwater berths accommodate up to 14.5m tide-assisted."
+    },
+    "Gangavaram": {
+      "port": "Gangavaram Deepwater Port",
+      "state": "Andhra Pradesh",
+      "draft": 14.0,
+      "max_loa": 310.0,
+      "max_beam": 50.0,
+      "berth_count": 7,
+      "max_vessels_at_port": 7,
+      "capacity": 280000,
+      "tidal_restriction": false,
+      "handling_type": "All-Weather Deepwater Bulk Terminal",
+      "restrictions_note": "Deepwater all-weather port capable of receiving fully laden Capesize bulk carriers without lightering."
+    },
+    "Gopalpur": {
+      "port": "Gopalpur Port",
+      "state": "Odisha",
+      "draft": 10.0,
+      "max_loa": 225.0,
+      "max_beam": 32.5,
+      "berth_count": 4,
+      "max_vessels_at_port": 4,
+      "capacity": 180000,
+      "tidal_restriction": true,
+      "handling_type": "Handysize / Supramax Specialized Terminal",
+      "restrictions_note": "Shallow draft harbor (10.0m max). Supramax and Handysize compliant; Panamax and Capesize prohibited."
+    },
+    "Dhamra": {
+      "port": "Dhamra Port",
+      "state": "Odisha",
+      "draft": 11.0,
+      "max_loa": 290.0,
+      "max_beam": 45.0,
+      "berth_count": 8,
+      "max_vessels_at_port": 8,
+      "capacity": 220000,
+      "tidal_restriction": true,
+      "handling_type": "Mechanized Capesize Bulk Handling Facility",
+      "restrictions_note": "Deep draft all-weather facility. Channel depth 11.0m to 14.0m with high tide window."
+    },
+    "Sagar-Sandheads": {
+      "port": "Sagar Island / Sandheads Anchorage",
+      "state": "West Bengal",
+      "draft": 15.0,
+      "max_loa": 330.0,
+      "max_beam": 55.0,
+      "berth_count": 12,
+      "max_vessels_at_port": 12,
+      "capacity": 300000,
+      "tidal_restriction": false,
+      "handling_type": "Deepwater STS Lightering & Anchorage Zone",
+      "restrictions_note": "Natural deepwater anchorage zone allowing full Capesize & VLOC STS lightering operations prior to river transit."
+    },
+    "Haldia": {
+      "port": "Haldia Dock Complex",
+      "state": "West Bengal",
+      "draft": 9.5,
+      "max_loa": 230.0,
+      "max_beam": 32.5,
+      "berth_count": 6,
+      "max_vessels_at_port": 6,
+      "capacity": 160000,
+      "tidal_restriction": true,
+      "handling_type": "Riverine Lock Dock System",
+      "restrictions_note": "Strict riverine draft ceiling (9.5m max); locks restrict LOA to 230m. Deep-draft bulk carriers must lighter at Sandheads."
+    }
+  },
+  "vessel_classes": {
+    "Handysize": {
+      "draft": 8.5,
+      "capacity": 35000,
+      "dwt": 38000,
+      "loa": 180.0,
+      "beam": 28.5,
+      "speed": 12.5,
+      "daily_fuel": 18.0
+    },
+    "Supramax": {
+      "draft": 9.5,
+      "capacity": 58000,
+      "dwt": 62000,
+      "loa": 195.0,
+      "beam": 32.2,
+      "speed": 12.8,
+      "daily_fuel": 24.0
+    },
+    "Panamax": {
+      "draft": 11.0,
+      "capacity": 80000,
+      "dwt": 82000,
+      "loa": 228.0,
+      "beam": 32.2,
+      "speed": 13.0,
+      "daily_fuel": 28.0
+    },
+    "Capesize": {
+      "draft": 12.5,
+      "capacity": 180000,
+      "dwt": 182000,
+      "loa": 292.0,
+      "beam": 45.0,
+      "speed": 13.0,
+      "daily_fuel": 36.0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+vessel_type,draft,loa,beam,capacity,dwt,speed,daily_fuel
+Handysize,8.5,180.0,28.5,35000,38000,12.5,18.0
+Supramax,9.5,195.0,32.2,58000,62000,12.8,24.0
+Panamax,11.0,228.0,32.2,80000,82000,13.0,28.0
+Capesize,12.5,292.0,45.0,180000,182000,13.0,36.0

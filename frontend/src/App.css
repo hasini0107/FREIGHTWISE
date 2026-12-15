@@ -1,0 +1,95 @@
+.app-bg {
+  background-color: #f1f6fd;
+  background-image:
+    radial-gradient(1200px 380px at 85% -80px, rgba(147, 197, 253, 0.28), transparent 70%),
+    linear-gradient(180deg, #f3f8fe 0%, #eef4fc 100%);
+  background-attachment: fixed;
+}
+
+@media print {
+  .app-bg {
+    background: #ffffff !important;
+  }
+}
+
+/* Precision controls adhering to 4px grid */
+.input-select {
+  @apply w-full bg-white border border-hairlineStrong rounded-lg px-3 py-2 text-sm text-frost
+    focus:outline-none focus:ring-1 focus:ring-[#0c2d42] focus:border-[#0c2d42] appearance-none
+    transition-colors duration-150;
+}
+.input-field {
+  @apply w-full bg-white border border-hairlineStrong rounded-lg px-3 py-2 text-sm text-frost font-mono
+    focus:outline-none focus:ring-1 focus:ring-[#0c2d42] focus:border-[#0c2d42]
+    transition-colors duration-150;
+}
+.field-hint {
+  @apply block mt-1 text-xs text-mist;
+}
+
+/* Virtual subtle ocean swell drift */
+@keyframes wave-drift {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes wave-drift-reverse {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.ocean-wave-slow {
+  animation: wave-drift 38s linear infinite;
+}
+
+.ocean-wave-med {
+  animation: wave-drift-reverse 28s linear infinite;
+}
+
+.ocean-wave-fast {
+  animation: wave-drift 22s linear infinite;
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-ticker {
+  animation: ticker 45s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}
+
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, rgba(15,23,42,0.03) 25%, rgba(15,23,42,0.07) 50%, rgba(15,23,42,0.03) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 2s ease-in-out infinite;
+}
+
+/* Heavier, clearer type everywhere */
+.font-mono { font-weight: 500; letter-spacing: -0.005em; }
+h1, h2, h3, h4 { font-weight: 700; }
+
+/* ---------- Executive report: designed print/PDF layout ---------- */
+.print-only { display: none; }
+@page { size: A4; margin: 0; }
+@media print {
+  html, body, #root { height: auto !important; background: #fff !important; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .screen-only { display: none !important; }
+  .print-only { display: block !important; }
+}
+
+@media print {
+  main { overflow: visible !important; padding: 0 !important; }
+  nav.md\:hidden, nav[class*="fixed"] { display: none !important; }
+  .app-bg { display: block !important; min-height: 0 !important; }
+}

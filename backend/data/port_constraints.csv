@@ -1,0 +1,8 @@
+port,draft,max_loa,max_beam,capacity,state,berth_count,max_vessels_at_port
+Paradip,10.5,260.0,40.0,200000,Odisha,8,8
+Visakhapatnam,11.5,280.0,45.0,250000,Andhra Pradesh,10,10
+Gangavaram,14.0,310.0,50.0,280000,Andhra Pradesh,7,7
+Gopalpur,10.0,225.0,32.5,180000,Odisha,4,4
+Dhamra,11.0,290.0,45.0,220000,Odisha,8,8
+Sagar-Sandheads,15.0,330.0,55.0,300000,West Bengal,12,12
+Haldia,9.5,230.0,32.5,160000,West Bengal,6,6

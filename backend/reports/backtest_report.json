@@ -1,0 +1,960 @@
+{
+  "generated_at": "2026-12-15T05:47:59+00:00",
+  "data_provenance": "SIMULATED_BENCHMARK",
+  "datasets": {
+    "active": {
+      "dataset": "shipped simulation (trend + season + i.i.d. noise)",
+      "destination": "Visakhapatnam",
+      "p_queue_at_destination": 0.254,
+      "assumptions": {
+        "commission_pct": 2.5,
+        "delay_cost_pct_per_day": 0.04,
+        "cargo_mt_for_usd_figures": 100000,
+        "first_test_day": 300,
+        "refit_every_days": 30,
+        "hyperparameters": "fixed a priori (logistic 0.7 / boosting 0.3, weak-signal margin 0.15); no tuning in the test window"
+      },
+      "horizons": {
+        "7": {
+          "horizon_days": 7,
+          "decisions_evaluated": 1980,
+          "delay_cost_pct_of_level": 0.201,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 1.54,
+              "avg_saving_usd_per_mt": 1.61,
+              "saving_usd_per_100k_mt_cargo": 161007.0,
+              "beats_fix_now_pct_of_days": 42.6,
+              "ci95_saving_pct": [
+                0.99,
+                1.97
+              ],
+              "share_of_oracle_pct": 58.3
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": -0.57,
+              "avg_saving_usd_per_mt": -0.272,
+              "saving_usd_per_100k_mt_cargo": -27204.0,
+              "beats_fix_now_pct_of_days": 48.4
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": -0.29,
+              "avg_saving_usd_per_mt": -0.136,
+              "saving_usd_per_100k_mt_cargo": -13602.0,
+              "beats_fix_now_pct_of_days": 48.4
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": -0.3,
+              "avg_saving_usd_per_mt": -0.129,
+              "saving_usd_per_100k_mt_cargo": -12947.0,
+              "beats_fix_now_pct_of_days": 32.5
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -0.74,
+              "avg_saving_usd_per_mt": -0.6,
+              "saving_usd_per_100k_mt_cargo": -59983.0,
+              "beats_fix_now_pct_of_days": 26.4
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": -0.87,
+              "avg_saving_usd_per_mt": -0.681,
+              "saving_usd_per_100k_mt_cargo": -68098.0,
+              "beats_fix_now_pct_of_days": 29.1
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 2.73,
+              "avg_saving_usd_per_mt": 2.761,
+              "saving_usd_per_100k_mt_cargo": 276135.0,
+              "beats_fix_now_pct_of_days": 48.4
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 37.8,
+            "MONITOR": 29.7,
+            "SECURE TONNAGE": 32.5
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 1.24,
+              "always_wait_saving_pct": -0.87,
+              "oracle_saving_pct": 2.38
+            },
+            "P10": {
+              "model_saving_pct": 1.79,
+              "always_wait_saving_pct": -0.62,
+              "oracle_saving_pct": 3.0
+            },
+            "P12": {
+              "model_saving_pct": 1.78,
+              "always_wait_saving_pct": -0.5,
+              "oracle_saving_pct": 2.85
+            },
+            "P9": {
+              "model_saving_pct": 1.65,
+              "always_wait_saving_pct": -0.58,
+              "oracle_saving_pct": 2.77
+            },
+            "R15": {
+              "model_saving_pct": 1.42,
+              "always_wait_saving_pct": -0.35,
+              "oracle_saving_pct": 2.62
+            },
+            "S11": {
+              "model_saving_pct": 1.38,
+              "always_wait_saving_pct": -0.51,
+              "oracle_saving_pct": 2.74
+            }
+          },
+          "per_quarter": {
+            "2025Q4": {
+              "model_saving_pct": 0.19,
+              "decisions": 384
+            },
+            "2026Q1": {
+              "model_saving_pct": 0.53,
+              "decisions": 540
+            },
+            "2026Q2": {
+              "model_saving_pct": 1.85,
+              "decisions": 546
+            },
+            "2026Q3": {
+              "model_saving_pct": 3.3,
+              "decisions": 510
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 1.65,
+              "always_wait_saving_pct": -0.37
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.201,
+              "model_saving_pct": 1.54,
+              "always_wait_saving_pct": -0.57
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 0.502,
+              "model_saving_pct": 1.39,
+              "always_wait_saving_pct": -0.86
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 1.003,
+              "model_saving_pct": 1.13,
+              "always_wait_saving_pct": -1.35
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 1.54,
+              "25pct_of_decisive_calls_downgraded": 1.09,
+              "50pct_of_decisive_calls_downgraded": 0.63,
+              "100pct_of_decisive_calls_downgraded": -0.29
+            }
+          },
+          "refits": 11,
+          "test_window": "2025-10-29 to 2026-09-23"
+        },
+        "15": {
+          "horizon_days": 15,
+          "decisions_evaluated": 1932,
+          "delay_cost_pct_of_level": 0.401,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 1.58,
+              "avg_saving_usd_per_mt": 1.667,
+              "saving_usd_per_100k_mt_cargo": 166688.0,
+              "beats_fix_now_pct_of_days": 43.2,
+              "ci95_saving_pct": [
+                0.79,
+                2.33
+              ],
+              "share_of_oracle_pct": 66.9
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": -0.88,
+              "avg_saving_usd_per_mt": -0.527,
+              "saving_usd_per_100k_mt_cargo": -52668.0,
+              "beats_fix_now_pct_of_days": 46.8
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": -0.44,
+              "avg_saving_usd_per_mt": -0.263,
+              "saving_usd_per_100k_mt_cargo": -26334.0,
+              "beats_fix_now_pct_of_days": 46.8
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": -0.44,
+              "avg_saving_usd_per_mt": -0.26,
+              "saving_usd_per_100k_mt_cargo": -26018.0,
+              "beats_fix_now_pct_of_days": 32.3
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -1.38,
+              "avg_saving_usd_per_mt": -1.191,
+              "saving_usd_per_100k_mt_cargo": -119150.0,
+              "beats_fix_now_pct_of_days": 22.6
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": -0.72,
+              "avg_saving_usd_per_mt": -0.513,
+              "saving_usd_per_100k_mt_cargo": -51325.0,
+              "beats_fix_now_pct_of_days": 30.3
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 2.43,
+              "avg_saving_usd_per_mt": 2.491,
+              "saving_usd_per_100k_mt_cargo": 249052.0,
+              "beats_fix_now_pct_of_days": 46.8
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 33.3,
+            "MONITOR": 33.4,
+            "SECURE TONNAGE": 33.3
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 1.32,
+              "always_wait_saving_pct": -0.89,
+              "oracle_saving_pct": 2.11
+            },
+            "P10": {
+              "model_saving_pct": 2.03,
+              "always_wait_saving_pct": -0.85,
+              "oracle_saving_pct": 2.97
+            },
+            "P12": {
+              "model_saving_pct": 1.44,
+              "always_wait_saving_pct": -1.11,
+              "oracle_saving_pct": 2.26
+            },
+            "P9": {
+              "model_saving_pct": 1.45,
+              "always_wait_saving_pct": -1.2,
+              "oracle_saving_pct": 2.21
+            },
+            "R15": {
+              "model_saving_pct": 1.51,
+              "always_wait_saving_pct": -0.76,
+              "oracle_saving_pct": 2.36
+            },
+            "S11": {
+              "model_saving_pct": 1.73,
+              "always_wait_saving_pct": -0.48,
+              "oracle_saving_pct": 2.67
+            }
+          },
+          "per_quarter": {
+            "2025Q4": {
+              "model_saving_pct": -0.37,
+              "decisions": 384
+            },
+            "2026Q1": {
+              "model_saving_pct": 0.32,
+              "decisions": 540
+            },
+            "2026Q2": {
+              "model_saving_pct": 2.45,
+              "decisions": 546
+            },
+            "2026Q3": {
+              "model_saving_pct": 3.65,
+              "decisions": 462
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 1.78,
+              "always_wait_saving_pct": -0.49
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.401,
+              "model_saving_pct": 1.58,
+              "always_wait_saving_pct": -0.88
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 1.003,
+              "model_saving_pct": 1.29,
+              "always_wait_saving_pct": -1.47
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 2.006,
+              "model_saving_pct": 0.81,
+              "always_wait_saving_pct": -2.45
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 1.58,
+              "25pct_of_decisive_calls_downgraded": 1.08,
+              "50pct_of_decisive_calls_downgraded": 0.57,
+              "100pct_of_decisive_calls_downgraded": -0.44
+            }
+          },
+          "refits": 11,
+          "test_window": "2025-10-29 to 2026-09-15"
+        },
+        "30": {
+          "horizon_days": 30,
+          "decisions_evaluated": 1842,
+          "delay_cost_pct_of_level": 0.777,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 2.16,
+              "avg_saving_usd_per_mt": 2.315,
+              "saving_usd_per_100k_mt_cargo": 231475.0,
+              "beats_fix_now_pct_of_days": 44.5,
+              "ci95_saving_pct": [
+                0.73,
+                4.11
+              ],
+              "share_of_oracle_pct": 82.8
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": -1.55,
+              "avg_saving_usd_per_mt": -1.008,
+              "saving_usd_per_100k_mt_cargo": -100770.0,
+              "beats_fix_now_pct_of_days": 46.0
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": -0.78,
+              "avg_saving_usd_per_mt": -0.504,
+              "saving_usd_per_100k_mt_cargo": -50385.0,
+              "beats_fix_now_pct_of_days": 46.0
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": -0.84,
+              "avg_saving_usd_per_mt": -0.569,
+              "saving_usd_per_100k_mt_cargo": -56869.0,
+              "beats_fix_now_pct_of_days": 30.3
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -2.53,
+              "avg_saving_usd_per_mt": -2.243,
+              "saving_usd_per_100k_mt_cargo": -224273.0,
+              "beats_fix_now_pct_of_days": 19.2
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": -0.45,
+              "avg_saving_usd_per_mt": -0.176,
+              "saving_usd_per_100k_mt_cargo": -17565.0,
+              "beats_fix_now_pct_of_days": 34.5
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 2.66,
+              "avg_saving_usd_per_mt": 2.796,
+              "saving_usd_per_100k_mt_cargo": 279593.0,
+              "beats_fix_now_pct_of_days": 46.0
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 40.6,
+            "MONITOR": 20.8,
+            "SECURE TONNAGE": 38.7
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 1.84,
+              "always_wait_saving_pct": -1.51,
+              "oracle_saving_pct": 2.33
+            },
+            "P10": {
+              "model_saving_pct": 2.69,
+              "always_wait_saving_pct": -1.53,
+              "oracle_saving_pct": 3.18
+            },
+            "P12": {
+              "model_saving_pct": 2.24,
+              "always_wait_saving_pct": -1.63,
+              "oracle_saving_pct": 2.75
+            },
+            "P9": {
+              "model_saving_pct": 1.86,
+              "always_wait_saving_pct": -1.69,
+              "oracle_saving_pct": 2.35
+            },
+            "R15": {
+              "model_saving_pct": 1.93,
+              "always_wait_saving_pct": -1.5,
+              "oracle_saving_pct": 2.34
+            },
+            "S11": {
+              "model_saving_pct": 2.4,
+              "always_wait_saving_pct": -1.46,
+              "oracle_saving_pct": 2.99
+            }
+          },
+          "per_quarter": {
+            "2025Q4": {
+              "model_saving_pct": -0.89,
+              "decisions": 384
+            },
+            "2026Q1": {
+              "model_saving_pct": 0.16,
+              "decisions": 540
+            },
+            "2026Q2": {
+              "model_saving_pct": 4.07,
+              "decisions": 546
+            },
+            "2026Q3": {
+              "model_saving_pct": 5.4,
+              "decisions": 372
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 2.54,
+              "always_wait_saving_pct": -0.8
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.777,
+              "model_saving_pct": 2.16,
+              "always_wait_saving_pct": -1.55
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 1.944,
+              "model_saving_pct": 1.58,
+              "always_wait_saving_pct": -2.69
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 3.887,
+              "model_saving_pct": 0.66,
+              "always_wait_saving_pct": -4.59
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 2.16,
+              "25pct_of_decisive_calls_downgraded": 1.42,
+              "50pct_of_decisive_calls_downgraded": 0.69,
+              "100pct_of_decisive_calls_downgraded": -0.78
+            }
+          },
+          "refits": 11,
+          "test_window": "2025-10-29 to 2026-08-31"
+        }
+      }
+    },
+    "stress": {
+      "dataset": "stress simulation (regime shifts, autocorrelation, volatility clustering)",
+      "destination": "Visakhapatnam",
+      "p_queue_at_destination": 0.254,
+      "assumptions": {
+        "commission_pct": 2.5,
+        "delay_cost_pct_per_day": 0.04,
+        "cargo_mt_for_usd_figures": 100000,
+        "first_test_day": 400,
+        "refit_every_days": 30,
+        "hyperparameters": "fixed a priori (logistic 0.7 / boosting 0.3, weak-signal margin 0.15); no tuning in the test window"
+      },
+      "horizons": {
+        "7": {
+          "horizon_days": 7,
+          "decisions_evaluated": 3552,
+          "delay_cost_pct_of_level": 0.201,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 0.56,
+              "avg_saving_usd_per_mt": 0.575,
+              "saving_usd_per_100k_mt_cargo": 57540.0,
+              "beats_fix_now_pct_of_days": 52.1,
+              "ci95_saving_pct": [
+                0.14,
+                0.96
+              ],
+              "share_of_oracle_pct": 32.6
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": 0.23,
+              "avg_saving_usd_per_mt": 0.254,
+              "saving_usd_per_100k_mt_cargo": 25390.0,
+              "beats_fix_now_pct_of_days": 53.3
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": 0.12,
+              "avg_saving_usd_per_mt": 0.127,
+              "saving_usd_per_100k_mt_cargo": 12695.0,
+              "beats_fix_now_pct_of_days": 53.3
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": 0.1,
+              "avg_saving_usd_per_mt": 0.113,
+              "saving_usd_per_100k_mt_cargo": 11336.0,
+              "beats_fix_now_pct_of_days": 35.1
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -0.61,
+              "avg_saving_usd_per_mt": -0.596,
+              "saving_usd_per_100k_mt_cargo": -59551.0,
+              "beats_fix_now_pct_of_days": 21.1
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": 0.61,
+              "avg_saving_usd_per_mt": 0.608,
+              "saving_usd_per_100k_mt_cargo": 60822.0,
+              "beats_fix_now_pct_of_days": 43.1
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 1.7,
+              "avg_saving_usd_per_mt": 1.768,
+              "saving_usd_per_100k_mt_cargo": 176772.0,
+              "beats_fix_now_pct_of_days": 53.3
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 23.1,
+            "MONITOR": 68.8,
+            "SECURE TONNAGE": 8.1
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 0.44,
+              "always_wait_saving_pct": 0.06,
+              "oracle_saving_pct": 1.64
+            },
+            "P10": {
+              "model_saving_pct": 0.63,
+              "always_wait_saving_pct": 0.25,
+              "oracle_saving_pct": 1.69
+            },
+            "P12": {
+              "model_saving_pct": 0.68,
+              "always_wait_saving_pct": 0.36,
+              "oracle_saving_pct": 1.86
+            },
+            "P9": {
+              "model_saving_pct": 0.63,
+              "always_wait_saving_pct": 0.39,
+              "oracle_saving_pct": 1.83
+            },
+            "R15": {
+              "model_saving_pct": 0.45,
+              "always_wait_saving_pct": 0.17,
+              "oracle_saving_pct": 1.5
+            },
+            "S11": {
+              "model_saving_pct": 0.5,
+              "always_wait_saving_pct": 0.15,
+              "oracle_saving_pct": 1.67
+            }
+          },
+          "per_quarter": {
+            "2024Q1": {
+              "model_saving_pct": -1.01,
+              "decisions": 330
+            },
+            "2024Q2": {
+              "model_saving_pct": 0.59,
+              "decisions": 546
+            },
+            "2024Q3": {
+              "model_saving_pct": 2.08,
+              "decisions": 552
+            },
+            "2024Q4": {
+              "model_saving_pct": -0.36,
+              "decisions": 552
+            },
+            "2025Q1": {
+              "model_saving_pct": -0.42,
+              "decisions": 540
+            },
+            "2025Q2": {
+              "model_saving_pct": 0.38,
+              "decisions": 546
+            },
+            "2025Q3": {
+              "model_saving_pct": 2.19,
+              "decisions": 486
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 0.67,
+              "always_wait_saving_pct": 0.43
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.201,
+              "model_saving_pct": 0.56,
+              "always_wait_saving_pct": 0.23
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 0.502,
+              "model_saving_pct": 0.39,
+              "always_wait_saving_pct": -0.06
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 1.003,
+              "model_saving_pct": 0.11,
+              "always_wait_saving_pct": -0.55
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 0.56,
+              "25pct_of_decisive_calls_downgraded": 0.45,
+              "50pct_of_decisive_calls_downgraded": 0.34,
+              "100pct_of_decisive_calls_downgraded": 0.12
+            }
+          },
+          "refits": 20,
+          "test_window": "2024-02-06 to 2025-09-19"
+        },
+        "15": {
+          "horizon_days": 15,
+          "decisions_evaluated": 3504,
+          "delay_cost_pct_of_level": 0.401,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 1.27,
+              "avg_saving_usd_per_mt": 1.333,
+              "saving_usd_per_100k_mt_cargo": 133312.0,
+              "beats_fix_now_pct_of_days": 46.9,
+              "ci95_saving_pct": [
+                0.33,
+                2.28
+              ],
+              "share_of_oracle_pct": 58.5
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": 0.21,
+              "avg_saving_usd_per_mt": 0.285,
+              "saving_usd_per_100k_mt_cargo": 28489.0,
+              "beats_fix_now_pct_of_days": 51.0
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": 0.1,
+              "avg_saving_usd_per_mt": 0.142,
+              "saving_usd_per_100k_mt_cargo": 14245.0,
+              "beats_fix_now_pct_of_days": 51.0
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": 0.09,
+              "avg_saving_usd_per_mt": 0.14,
+              "saving_usd_per_100k_mt_cargo": 13965.0,
+              "beats_fix_now_pct_of_days": 33.8
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -0.98,
+              "avg_saving_usd_per_mt": -0.938,
+              "saving_usd_per_100k_mt_cargo": -93832.0,
+              "beats_fix_now_pct_of_days": 19.1
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": 0.76,
+              "avg_saving_usd_per_mt": 0.78,
+              "saving_usd_per_100k_mt_cargo": 77987.0,
+              "beats_fix_now_pct_of_days": 42.0
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 2.16,
+              "avg_saving_usd_per_mt": 2.277,
+              "saving_usd_per_100k_mt_cargo": 227722.0,
+              "beats_fix_now_pct_of_days": 51.0
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 44.4,
+            "MONITOR": 29.8,
+            "SECURE TONNAGE": 25.8
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 1.01,
+              "always_wait_saving_pct": -0.07,
+              "oracle_saving_pct": 1.97
+            },
+            "P10": {
+              "model_saving_pct": 1.4,
+              "always_wait_saving_pct": 0.22,
+              "oracle_saving_pct": 2.19
+            },
+            "P12": {
+              "model_saving_pct": 1.45,
+              "always_wait_saving_pct": 0.4,
+              "oracle_saving_pct": 2.4
+            },
+            "P9": {
+              "model_saving_pct": 1.34,
+              "always_wait_saving_pct": 0.47,
+              "oracle_saving_pct": 2.34
+            },
+            "R15": {
+              "model_saving_pct": 1.16,
+              "always_wait_saving_pct": 0.14,
+              "oracle_saving_pct": 1.88
+            },
+            "S11": {
+              "model_saving_pct": 1.25,
+              "always_wait_saving_pct": 0.08,
+              "oracle_saving_pct": 2.19
+            }
+          },
+          "per_quarter": {
+            "2024Q1": {
+              "model_saving_pct": -1.22,
+              "decisions": 330
+            },
+            "2024Q2": {
+              "model_saving_pct": 1.28,
+              "decisions": 546
+            },
+            "2024Q3": {
+              "model_saving_pct": 3.82,
+              "decisions": 552
+            },
+            "2024Q4": {
+              "model_saving_pct": -0.06,
+              "decisions": 552
+            },
+            "2025Q1": {
+              "model_saving_pct": -0.33,
+              "decisions": 540
+            },
+            "2025Q2": {
+              "model_saving_pct": 1.15,
+              "decisions": 546
+            },
+            "2025Q3": {
+              "model_saving_pct": 3.69,
+              "decisions": 438
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 1.5,
+              "always_wait_saving_pct": 0.6
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.401,
+              "model_saving_pct": 1.27,
+              "always_wait_saving_pct": 0.21
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 1.003,
+              "model_saving_pct": 0.92,
+              "always_wait_saving_pct": -0.38
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 2.006,
+              "model_saving_pct": 0.34,
+              "always_wait_saving_pct": -1.36
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 1.27,
+              "25pct_of_decisive_calls_downgraded": 0.98,
+              "50pct_of_decisive_calls_downgraded": 0.68,
+              "100pct_of_decisive_calls_downgraded": 0.1
+            }
+          },
+          "refits": 20,
+          "test_window": "2024-02-06 to 2025-09-11"
+        },
+        "30": {
+          "horizon_days": 30,
+          "decisions_evaluated": 3414,
+          "delay_cost_pct_of_level": 0.777,
+          "policies": {
+            "model (this system)": {
+              "avg_saving_vs_fix_now_pct": 2.2,
+              "avg_saving_usd_per_mt": 2.393,
+              "saving_usd_per_100k_mt_cargo": 239277.0,
+              "beats_fix_now_pct_of_days": 46.8,
+              "ci95_saving_pct": [
+                0.71,
+                4.17
+              ],
+              "share_of_oracle_pct": 75.6
+            },
+            "fix now (baseline)": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.0,
+              "saving_usd_per_100k_mt_cargo": 0.0,
+              "beats_fix_now_pct_of_days": 0.0
+            },
+            "always wait": {
+              "avg_saving_vs_fix_now_pct": 0.08,
+              "avg_saving_usd_per_mt": 0.316,
+              "saving_usd_per_100k_mt_cargo": 31627.0,
+              "beats_fix_now_pct_of_days": 51.6
+            },
+            "always monitor (split)": {
+              "avg_saving_vs_fix_now_pct": 0.04,
+              "avg_saving_usd_per_mt": 0.158,
+              "saving_usd_per_100k_mt_cargo": 15814.0,
+              "beats_fix_now_pct_of_days": 51.6
+            },
+            "random": {
+              "avg_saving_vs_fix_now_pct": 0.0,
+              "avg_saving_usd_per_mt": 0.13,
+              "saving_usd_per_100k_mt_cargo": 12981.0,
+              "beats_fix_now_pct_of_days": 34.1
+            },
+            "mean-reversion rule": {
+              "avg_saving_vs_fix_now_pct": -1.59,
+              "avg_saving_usd_per_mt": -1.513,
+              "saving_usd_per_100k_mt_cargo": -151277.0,
+              "beats_fix_now_pct_of_days": 18.2
+            },
+            "momentum rule": {
+              "avg_saving_vs_fix_now_pct": 0.98,
+              "avg_saving_usd_per_mt": 1.093,
+              "saving_usd_per_100k_mt_cargo": 109274.0,
+              "beats_fix_now_pct_of_days": 43.1
+            },
+            "hindsight oracle (ceiling)": {
+              "avg_saving_vs_fix_now_pct": 2.93,
+              "avg_saving_usd_per_mt": 3.163,
+              "saving_usd_per_100k_mt_cargo": 316328.0,
+              "beats_fix_now_pct_of_days": 51.6
+            }
+          },
+          "model_decision_mix_pct": {
+            "WAIT": 48.1,
+            "MONITOR": 15.3,
+            "SECURE TONNAGE": 36.6
+          },
+          "per_route": {
+            "C18": {
+              "model_saving_pct": 1.66,
+              "always_wait_saving_pct": -0.37,
+              "oracle_saving_pct": 2.48
+            },
+            "P10": {
+              "model_saving_pct": 2.45,
+              "always_wait_saving_pct": 0.1,
+              "oracle_saving_pct": 3.02
+            },
+            "P12": {
+              "model_saving_pct": 2.5,
+              "always_wait_saving_pct": 0.37,
+              "oracle_saving_pct": 3.19
+            },
+            "P9": {
+              "model_saving_pct": 2.3,
+              "always_wait_saving_pct": 0.59,
+              "oracle_saving_pct": 3.26
+            },
+            "R15": {
+              "model_saving_pct": 2.02,
+              "always_wait_saving_pct": -0.06,
+              "oracle_saving_pct": 2.49
+            },
+            "S11": {
+              "model_saving_pct": 2.28,
+              "always_wait_saving_pct": -0.14,
+              "oracle_saving_pct": 3.13
+            }
+          },
+          "per_quarter": {
+            "2024Q1": {
+              "model_saving_pct": -2.49,
+              "decisions": 330
+            },
+            "2024Q2": {
+              "model_saving_pct": 2.91,
+              "decisions": 546
+            },
+            "2024Q3": {
+              "model_saving_pct": 5.86,
+              "decisions": 552
+            },
+            "2024Q4": {
+              "model_saving_pct": 0.02,
+              "decisions": 552
+            },
+            "2025Q1": {
+              "model_saving_pct": -0.02,
+              "decisions": 540
+            },
+            "2025Q2": {
+              "model_saving_pct": 3.11,
+              "decisions": 546
+            },
+            "2025Q3": {
+              "model_saving_pct": 5.23,
+              "decisions": 348
+            }
+          },
+          "delay_cost_sensitivity": {
+            "delay_cost_x0": {
+              "delay_cost_pct": 0.0,
+              "model_saving_pct": 2.63,
+              "always_wait_saving_pct": 0.84
+            },
+            "delay_cost_x1": {
+              "delay_cost_pct": 0.777,
+              "model_saving_pct": 2.2,
+              "always_wait_saving_pct": 0.08
+            },
+            "delay_cost_x2.5": {
+              "delay_cost_pct": 1.944,
+              "model_saving_pct": 1.57,
+              "always_wait_saving_pct": -1.06
+            },
+            "delay_cost_x5": {
+              "delay_cost_pct": 3.887,
+              "model_saving_pct": 0.53,
+              "always_wait_saving_pct": -2.95
+            }
+          },
+          "guardrail_downgrade_sensitivity": {
+            "note": "Not a replay of the live guardrails: a what-if showing how the saving shrinks toward the always-monitor split as more decisive calls are downgraded to MONITOR.",
+            "model_saving_pct": {
+              "0pct_of_decisive_calls_downgraded": 2.2,
+              "25pct_of_decisive_calls_downgraded": 1.66,
+              "50pct_of_decisive_calls_downgraded": 1.12,
+              "100pct_of_decisive_calls_downgraded": 0.04
+            }
+          },
+          "refits": 19,
+          "test_window": "2024-02-06 to 2025-08-27"
+        }
+      }
+    }
+  }
+}

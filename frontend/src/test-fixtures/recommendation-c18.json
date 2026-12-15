@@ -1,0 +1,964 @@
+{
+ "action": "WAIT",
+ "all_suitable_vessels": [
+  {
+   "alternative_ports": [
+    "Sagar-Sandheads",
+    "Gangavaram"
+   ],
+   "beam": 32.2,
+   "capacity": 80000,
+   "compatibility": [
+    {
+     "beam": 28.5,
+     "beam_compatible": true,
+     "capacity": 35000,
+     "compatible": true,
+     "draft": 8.5,
+     "draft_compatible": true,
+     "dwt": 38000,
+     "loa": 180.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Handysize"
+    },
+    {
+     "beam": 32.2,
+     "beam_compatible": true,
+     "capacity": 58000,
+     "compatible": true,
+     "draft": 9.5,
+     "draft_compatible": true,
+     "dwt": 62000,
+     "loa": 195.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Supramax"
+    },
+    {
+     "beam": 32.2,
+     "beam_compatible": true,
+     "capacity": 80000,
+     "compatible": true,
+     "draft": 11.0,
+     "draft_compatible": true,
+     "dwt": 82000,
+     "loa": 228.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Panamax"
+    },
+    {
+     "beam": 45.0,
+     "beam_compatible": true,
+     "capacity": 180000,
+     "compatible": false,
+     "draft": 12.5,
+     "draft_compatible": false,
+     "dwt": 182000,
+     "loa": 292.0,
+     "loa_compatible": false,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel draft (12.5m) exceeds Visakhapatnam Port (Vizag) available draft (11.0m = 11.5m port depth - 0.5m UKC margin) by 1.5m (grounding hazard).",
+      "Vessel LOA (292.0m) exceeds Visakhapatnam Port (Vizag) berth limit (280.0m) by 12.0m (berth overhang risk)."
+     ],
+     "vessel_type": "Capesize"
+    }
+   ],
+   "draft": 11.0,
+   "error": null,
+   "loa": 228.0,
+   "multi_voyage": true,
+   "multi_voyage_note": "Single voyage: NOT SUFFICIENT. Recommended: 2 voyages (Voyage 1: 80,000 MT, Voyage 2: 20,000 MT).",
+   "reason": "Panamax is the maximum dimension vessel permissible at Visakhapatnam (draft limit 11.5m). Cargo volume (100,000 MT) exceeds single-vessel capacity (80,000 MT); 2 consecutive voyages are planned.",
+   "single_voyage_sufficient": false,
+   "suitability_score": 0.8,
+   "vessel_type": "Panamax",
+   "voyage_allocations": [
+    {
+     "capacity_utilization_pct": 100.0,
+     "cargo_mt": 80000.0,
+     "vessel_class": "Panamax",
+     "voyage": 1
+    },
+    {
+     "capacity_utilization_pct": 25.0,
+     "cargo_mt": 20000.0,
+     "vessel_class": "Panamax",
+     "voyage": 2
+    }
+   ],
+   "voyages_required": 2
+  }
+ ],
+ "cargo_qty": 100000.0,
+ "contract_strategy": {
+  "reason": "Freight rates are forecast to soften (-8.5%). Booking on the Spot Market allows charterers to capture cheaper prompt fixtures and avoid being locked into overpriced period commitments.",
+  "recommended_strategy": "spot",
+  "strategies": {
+   "medium_term": {
+    "duration": "6 to 12 months",
+    "flexibility": "Low operational flexibility",
+    "name": "Medium-Term Period Charter",
+    "rate_exposure": "Fixed budget predictability",
+    "suitable_for": "Long-term baseline plant consumption with low market volatility",
+    "typical_term": "6-12 months period"
+   },
+   "multi_voyage": {
+    "duration": "3 to 6 months",
+    "flexibility": "High operational certainty",
+    "name": "Contract of Affreightment (COA) / Multi-Voyage",
+    "rate_exposure": "Fixed or collar-indexed rate structure",
+    "suitable_for": "Large cargo volumes (>80,000 MT) requiring scheduled parcel liftoffs",
+    "typical_term": "3-6 consecutive voyages"
+   },
+   "short_term": {
+    "duration": "1 to 3 months",
+    "flexibility": "Moderate",
+    "name": "Short-Term Time Charter",
+    "rate_exposure": "Fixed period hire rate",
+    "suitable_for": "Firming rates with moderate cargo visibility",
+    "typical_term": "30-90 days period"
+   },
+   "spot": {
+    "duration": "1 voyage (prompt)",
+    "flexibility": "High",
+    "name": "Single Voyage Spot Charter",
+    "rate_exposure": "Full spot market exposure",
+    "suitable_for": "Softening rates, one-off surplus parcels, testing new trade routes",
+    "typical_term": "Single voyage fixture"
+   }
+  },
+  "strategy_name": "Single Voyage Spot Charter"
+ },
+ "contract_type": "short_term",
+ "cost_breakdown": {
+  "bunker_cost": 2500000.0,
+  "cost_per_mt": 136.09,
+  "freight_cost": 11109000.0,
+  "total_cost": 13609000.0
+ },
+ "current_rate": 121.44,
+ "data_source_metadata": {
+  "data_source": "SIMULATED_BENCHMARK",
+  "description": "Modeled after Baltic Exchange Route benchmark characteristics."
+ },
+ "decision_label": "WAIT",
+ "destination_port": "Visakhapatnam",
+ "forecast": {
+  "confidence": 92.9,
+  "expected_change_percent": -8.52,
+  "forecast_series": [
+   {
+    "daily_delta": -0.42,
+    "daily_delta_pct": -0.34,
+    "date": "2026-10-01",
+    "day": 1,
+    "is_model_checkpoint": false,
+    "lower": 116.26,
+    "model_horizon": null,
+    "rate": 121.02,
+    "upper": 125.78
+   },
+   {
+    "daily_delta": -0.83,
+    "daily_delta_pct": -0.69,
+    "date": "2026-10-02",
+    "day": 2,
+    "is_model_checkpoint": false,
+    "lower": 111.09,
+    "model_horizon": null,
+    "rate": 120.6,
+    "upper": 130.12
+   },
+   {
+    "daily_delta": -1.25,
+    "daily_delta_pct": -1.03,
+    "date": "2026-10-03",
+    "day": 3,
+    "is_model_checkpoint": false,
+    "lower": 105.91,
+    "model_horizon": null,
+    "rate": 120.19,
+    "upper": 134.46
+   },
+   {
+    "daily_delta": -1.67,
+    "daily_delta_pct": -1.37,
+    "date": "2026-10-04",
+    "day": 4,
+    "is_model_checkpoint": false,
+    "lower": 100.74,
+    "model_horizon": null,
+    "rate": 119.77,
+    "upper": 138.8
+   },
+   {
+    "daily_delta": -2.08,
+    "daily_delta_pct": -1.71,
+    "date": "2026-10-05",
+    "day": 5,
+    "is_model_checkpoint": false,
+    "lower": 95.56,
+    "model_horizon": null,
+    "rate": 119.35,
+    "upper": 143.15
+   },
+   {
+    "daily_delta": -2.5,
+    "daily_delta_pct": -2.06,
+    "date": "2026-10-06",
+    "day": 6,
+    "is_model_checkpoint": false,
+    "lower": 90.39,
+    "model_horizon": null,
+    "rate": 118.94,
+    "upper": 147.49
+   },
+   {
+    "daily_delta": -2.91,
+    "daily_delta_pct": -2.4,
+    "date": "2026-10-07",
+    "day": 7,
+    "is_model_checkpoint": true,
+    "lower": 85.21,
+    "model_horizon": 7,
+    "rate": 118.52,
+    "upper": 151.83
+   },
+   {
+    "daily_delta": -4.59,
+    "daily_delta_pct": -3.78,
+    "date": "2026-10-08",
+    "day": 8,
+    "is_model_checkpoint": false,
+    "lower": 83.66,
+    "model_horizon": null,
+    "rate": 116.84,
+    "upper": 150.03
+   },
+   {
+    "daily_delta": -6.27,
+    "daily_delta_pct": -5.17,
+    "date": "2026-10-09",
+    "day": 9,
+    "is_model_checkpoint": false,
+    "lower": 82.1,
+    "model_horizon": null,
+    "rate": 115.16,
+    "upper": 148.22
+   },
+   {
+    "daily_delta": -7.95,
+    "daily_delta_pct": -6.55,
+    "date": "2026-10-10",
+    "day": 10,
+    "is_model_checkpoint": false,
+    "lower": 80.55,
+    "model_horizon": null,
+    "rate": 113.48,
+    "upper": 146.41
+   },
+   {
+    "daily_delta": -9.63,
+    "daily_delta_pct": -7.93,
+    "date": "2026-10-11",
+    "day": 11,
+    "is_model_checkpoint": false,
+    "lower": 79.0,
+    "model_horizon": null,
+    "rate": 111.8,
+    "upper": 144.61
+   },
+   {
+    "daily_delta": -11.31,
+    "daily_delta_pct": -9.32,
+    "date": "2026-10-12",
+    "day": 12,
+    "is_model_checkpoint": false,
+    "lower": 77.45,
+    "model_horizon": null,
+    "rate": 110.12,
+    "upper": 142.8
+   },
+   {
+    "daily_delta": -12.99,
+    "daily_delta_pct": -10.7,
+    "date": "2026-10-13",
+    "day": 13,
+    "is_model_checkpoint": false,
+    "lower": 75.89,
+    "model_horizon": null,
+    "rate": 108.44,
+    "upper": 141.0
+   },
+   {
+    "daily_delta": -14.67,
+    "daily_delta_pct": -12.08,
+    "date": "2026-10-14",
+    "day": 14,
+    "is_model_checkpoint": false,
+    "lower": 74.34,
+    "model_horizon": null,
+    "rate": 106.77,
+    "upper": 139.19
+   },
+   {
+    "daily_delta": -16.35,
+    "daily_delta_pct": -13.46,
+    "date": "2026-10-15",
+    "day": 15,
+    "is_model_checkpoint": true,
+    "lower": 72.79,
+    "model_horizon": 15,
+    "rate": 105.09,
+    "upper": 137.39
+   },
+   {
+    "daily_delta": -15.95,
+    "daily_delta_pct": -13.13,
+    "date": "2026-10-16",
+    "day": 16,
+    "is_model_checkpoint": false,
+    "lower": 73.17,
+    "model_horizon": null,
+    "rate": 105.49,
+    "upper": 137.8
+   },
+   {
+    "daily_delta": -15.55,
+    "daily_delta_pct": -12.81,
+    "date": "2026-10-17",
+    "day": 17,
+    "is_model_checkpoint": false,
+    "lower": 73.55,
+    "model_horizon": null,
+    "rate": 105.89,
+    "upper": 138.22
+   },
+   {
+    "daily_delta": -15.15,
+    "daily_delta_pct": -12.48,
+    "date": "2026-10-18",
+    "day": 18,
+    "is_model_checkpoint": false,
+    "lower": 73.94,
+    "model_horizon": null,
+    "rate": 106.29,
+    "upper": 138.64
+   },
+   {
+    "daily_delta": -14.75,
+    "daily_delta_pct": -12.15,
+    "date": "2026-10-19",
+    "day": 19,
+    "is_model_checkpoint": false,
+    "lower": 74.32,
+    "model_horizon": null,
+    "rate": 106.69,
+    "upper": 139.05
+   },
+   {
+    "daily_delta": -14.35,
+    "daily_delta_pct": -11.82,
+    "date": "2026-10-20",
+    "day": 20,
+    "is_model_checkpoint": false,
+    "lower": 74.7,
+    "model_horizon": null,
+    "rate": 107.09,
+    "upper": 139.47
+   },
+   {
+    "daily_delta": -13.95,
+    "daily_delta_pct": -11.49,
+    "date": "2026-10-21",
+    "day": 21,
+    "is_model_checkpoint": false,
+    "lower": 75.09,
+    "model_horizon": null,
+    "rate": 107.49,
+    "upper": 139.89
+   },
+   {
+    "daily_delta": -13.55,
+    "daily_delta_pct": -11.16,
+    "date": "2026-10-22",
+    "day": 22,
+    "is_model_checkpoint": false,
+    "lower": 75.47,
+    "model_horizon": null,
+    "rate": 107.89,
+    "upper": 140.3
+   },
+   {
+    "daily_delta": -13.15,
+    "daily_delta_pct": -10.83,
+    "date": "2026-10-23",
+    "day": 23,
+    "is_model_checkpoint": false,
+    "lower": 75.85,
+    "model_horizon": null,
+    "rate": 108.29,
+    "upper": 140.72
+   },
+   {
+    "daily_delta": -12.75,
+    "daily_delta_pct": -10.5,
+    "date": "2026-10-24",
+    "day": 24,
+    "is_model_checkpoint": false,
+    "lower": 76.24,
+    "model_horizon": null,
+    "rate": 108.69,
+    "upper": 141.14
+   },
+   {
+    "daily_delta": -12.35,
+    "daily_delta_pct": -10.17,
+    "date": "2026-10-25",
+    "day": 25,
+    "is_model_checkpoint": false,
+    "lower": 76.62,
+    "model_horizon": null,
+    "rate": 109.09,
+    "upper": 141.55
+   },
+   {
+    "daily_delta": -11.95,
+    "daily_delta_pct": -9.84,
+    "date": "2026-10-26",
+    "day": 26,
+    "is_model_checkpoint": false,
+    "lower": 77.0,
+    "model_horizon": null,
+    "rate": 109.49,
+    "upper": 141.97
+   },
+   {
+    "daily_delta": -11.55,
+    "daily_delta_pct": -9.51,
+    "date": "2026-10-27",
+    "day": 27,
+    "is_model_checkpoint": false,
+    "lower": 77.39,
+    "model_horizon": null,
+    "rate": 109.89,
+    "upper": 142.39
+   },
+   {
+    "daily_delta": -11.15,
+    "daily_delta_pct": -9.18,
+    "date": "2026-10-28",
+    "day": 28,
+    "is_model_checkpoint": false,
+    "lower": 77.77,
+    "model_horizon": null,
+    "rate": 110.29,
+    "upper": 142.8
+   },
+   {
+    "daily_delta": -10.75,
+    "daily_delta_pct": -8.85,
+    "date": "2026-10-29",
+    "day": 29,
+    "is_model_checkpoint": false,
+    "lower": 78.15,
+    "model_horizon": null,
+    "rate": 110.69,
+    "upper": 143.22
+   },
+   {
+    "daily_delta": -10.35,
+    "daily_delta_pct": -8.52,
+    "date": "2026-10-30",
+    "day": 30,
+    "is_model_checkpoint": true,
+    "lower": 78.54,
+    "model_horizon": 30,
+    "rate": 111.09,
+    "upper": 143.64
+   }
+  ],
+  "horizon_days": 30,
+  "lower_bound": 78.54,
+  "market_level": 121.44,
+  "prediction": 111.09,
+  "spot_rate": 121.14,
+  "upper_bound": 143.64
+ },
+ "idle_scenario": {
+  "action": "REPOSITION BALLAST",
+  "explanation": "Regional freight rates are weakening with excess prompt tonnage. Recommendation: Promptly reposition ballast leg toward high-demand export hubs (e.g. Newcastle, Australia or Richards Bay) rather than idling at discharge anchorage.",
+  "strategy": "Direct Repositioning to High-Demand Export Basin"
+ },
+ "is_urgent": false,
+ "laycan_flexibility_days": 30,
+ "market_entry": {
+  "action": "WAIT",
+  "decision_confidence": 0.9759,
+  "decision_horizon_days": 30,
+  "decision_label": "WAIT",
+  "decision_probabilities": {
+   "MONITOR": 0.0141,
+   "SECURE TONNAGE": 0.01,
+   "WAIT": 0.9759
+  },
+  "decision_source": "ml_decision_model",
+  "deferral_cost_pct": 0.777,
+  "direction": "FALLING",
+  "effective_horizon_days": 30,
+  "expected_change_model_pct": -7.6,
+  "expected_change_percent": -8.52,
+  "explanation": "The decision model favours waiting (WAIT 98% \u00b7 MONITOR 1% \u00b7 CHARTER NOW 1%) over a 30-day window. Freight rates are forecast to soften by -8.5% against the $121.44/MT 7-day market benchmark; with a flexible laycan (30 days) the charterer can defer the fixture and capture lower spot rates.",
+  "forecast_conflict": false,
+  "forecast_horizon_days": 30,
+  "limitations": [
+   "ML decision model out-of-sample accuracy 76.3% (majority-class baseline 46.6%); trained on simulated benchmark data.",
+   "Decision-support recommendation based on time-series forecast models and port constraints.",
+   "Market conditions may be impacted by unpredicted geopolitical events, weather disruptions, or bunker price shocks.",
+   "Always consult fixture reports and operational laycan requirements before executing binding charter parties."
+  ],
+  "model_call": "WAIT",
+  "model_drivers": [
+   {
+    "description": "7-day market level is 13.8% above the 30-day average",
+    "factor": "m7_vs_m30",
+    "weight": 6.688
+   },
+   {
+    "description": "7-day market level is 7.0% above the 90-day average",
+    "factor": "m7_vs_m90",
+    "weight": 0.809
+   },
+   {
+    "description": "Calendar position in the annual freight cycle favours this call",
+    "factor": "seasonal_phase",
+    "weight": 0.082
+   }
+  ],
+  "model_evidence": {
+   "blocked_cv": {
+    "accuracy_pct": 76.3,
+    "avg_saving_vs_fix_now_pct": {
+     "always_monitor": 0.45,
+     "always_secure": 0.0,
+     "always_wait": 0.9,
+     "hindsight_oracle": 3.68,
+     "model": 3.44
+    },
+    "decisive_call_share_pct": 84.8,
+    "hindsight_class_share_pct": {
+     "MONITOR": 22.1,
+     "SECURE TONNAGE": 31.3,
+     "WAIT": 46.6
+    },
+    "log_loss": 0.56,
+    "macro_f1": 0.699,
+    "majority_class_accuracy_pct": 46.6,
+    "samples": 3114,
+    "wrong_direction_rate_pct": 2.8
+   },
+   "forward_holdout": {
+    "accuracy_pct": 81.6,
+    "avg_saving_vs_fix_now_pct": {
+     "always_monitor": 3.12,
+     "always_secure": 0.0,
+     "always_wait": 6.24,
+     "hindsight_oracle": 6.55,
+     "model": 6.44
+    },
+    "decisive_call_share_pct": 94.6,
+    "hindsight_class_share_pct": {
+     "MONITOR": 17.1,
+     "SECURE TONNAGE": 7.2,
+     "WAIT": 75.6
+    },
+    "log_loss": 0.436,
+    "macro_f1": 0.584,
+    "majority_class_accuracy_pct": 7.2,
+    "samples": 624,
+    "window": "2026-05-20 to 2026-08-31",
+    "wrong_direction_rate_pct": 3.1
+   },
+   "method": "6-block time-series cross-validation over all seasons with a 31-day purge gap either side of each held-out block; blend weight and confidence threshold chosen on out-of-fold predictions",
+   "trained_through": "2026-09-30"
+  },
+  "operational_constraints": [
+   "Set a stop-wait trigger if rates reverse or vessel availability tightens."
+  ],
+  "primary_reasons": [
+   "Decision model: WAIT is the most likely best outcome (98% probability).",
+   "Forecast projects -8.5% softening versus the 7-day benchmark over 30 days.",
+   "Flexible laycan (30 days) enables waiting for more favorable fixture rates.",
+   "Expected saving (~7.6%) exceeds the estimated 0.8% delay cost at this destination.",
+   "7-day market level is 13.8% above the 30-day average",
+   "7-day market level is 7.0% above the 90-day average",
+   "Calendar position in the annual freight cycle favours this call"
+  ],
+  "probability_margin": 0.9618,
+  "requested_horizon_days": 30,
+  "risk_score": 19.1,
+  "route_reliability": {
+   "accuracy_pct": 75.3,
+   "oracle_saving_pct": 3.34,
+   "reliability": "HIGH",
+   "saving_pct": 3.22,
+   "share_of_oracle_pct": 96.4,
+   "wrong_direction_rate_pct": 3.0
+  },
+  "safety_gate": null,
+  "signal": "WAIT",
+  "signal_strength": "STRONG",
+  "title": "WAIT \u2014 Market Softening Expected Ahead"
+ },
+ "multi_voyage_note": "Single voyage: NOT SUFFICIENT. Recommended: 2 voyages (Voyage 1: 80,000 MT, Voyage 2: 20,000 MT).",
+ "multi_voyage_required": true,
+ "origin": "Australia",
+ "port_availability": {
+  "availability_score": 74.6,
+  "berth_occupancy_percent": 72.0,
+  "draft_clearance_m": 0.5,
+  "estimated_waiting_days": 0.25,
+  "is_compatible": true,
+  "port": "Visakhapatnam",
+  "port_risk": 25.4,
+  "probability_of_waiting_percent": 25.4
+ },
+ "recommended_vessel": "Panamax",
+ "risk_assessment": {
+  "demand_risk": 0.0,
+  "forecast_risk": 24.1,
+  "level": "LOW",
+  "methodology": "Weighted Composite Maritime Risk Index (Forecast Uncertainty, Historical Volatility, Port Congestion, Demand Variance)",
+  "overall_risk": 19.1,
+  "port_risk": 25.4,
+  "volatility_risk": 14.5
+ },
+ "route": "C18",
+ "sea_routes": {
+  "destination": "Visakhapatnam",
+  "destination_coords": [
+   17.686,
+   83.218
+  ],
+  "destination_port": "Visakhapatnam Port (Vizag)",
+  "disclaimer": "Prototype Maritime Corridor \u2014 Verified ocean routing avoiding landmasses. Real AIS integration planned for production.",
+  "origin": "Australia",
+  "origin_coords": [
+   -32.93,
+   151.78
+  ],
+  "origin_port": "Newcastle",
+  "port_specs": {
+   "capacity": 250000,
+   "draft": 11.5,
+   "lat": 17.686,
+   "lon": 83.218,
+   "max_beam": 45.0,
+   "max_loa": 280.0,
+   "port": "Visakhapatnam Port (Vizag)",
+   "state": "Andhra Pradesh"
+  },
+  "route_count": 2,
+  "routes": [
+   {
+    "checkpoints": [
+     "Newcastle Loading",
+     "Bass Strait",
+     "Great Australian Bight",
+     "Cape Leeuwin",
+     "South Indian Ocean",
+     "Bay of Bengal",
+     "Visakhapatnam Port (Vizag) Offshore Approach",
+     "Visakhapatnam Port (Vizag) Berth"
+    ],
+    "corridor_classification": "Prototype Maritime Corridor",
+    "corridor_name": "Australia \u00b7 Southern Ocean & Cape Leeuwin Corridor",
+    "description": "Main capesize coal route via Bass Strait, Great Australian Bight and Southern Indian Ocean.",
+    "destination_port": "Visakhapatnam Port (Vizag)",
+    "distance_nm": 5886.3,
+    "estimated_days": 19.6,
+    "name": "Australia \u00b7 Southern Ocean & Cape Leeuwin Corridor \u2192 Visakhapatnam Port (Vizag)",
+    "nav_warning": "Planning and decision-support maritime corridor with verified ocean waypoints. Not for live ship navigation.",
+    "origin_country": "Australia",
+    "origin_port": "Newcastle",
+    "route_id": "AUS-IND-S-01",
+    "service_speed_kn": 12.5,
+    "type": "primary",
+    "waypoint_count": 16,
+    "waypoints": [
+     [
+      -32.93,
+      151.78
+     ],
+     [
+      -34.5,
+      152.5
+     ],
+     [
+      -38.0,
+      150.5
+     ],
+     [
+      -39.5,
+      146.5
+     ],
+     [
+      -40.0,
+      140.0
+     ],
+     [
+      -38.5,
+      130.0
+     ],
+     [
+      -36.5,
+      122.0
+     ],
+     [
+      -35.5,
+      114.0
+     ],
+     [
+      -30.0,
+      105.0
+     ],
+     [
+      -20.0,
+      96.0
+     ],
+     [
+      -8.0,
+      90.0
+     ],
+     [
+      0.0,
+      88.0
+     ],
+     [
+      6.0,
+      86.0
+     ],
+     [
+      13.5,
+      86.5
+     ],
+     [
+      17.3,
+      83.8
+     ],
+     [
+      17.686,
+      83.218
+     ]
+    ]
+   },
+   {
+    "checkpoints": [
+     "Newcastle Loading",
+     "Coral Sea",
+     "Torres Strait",
+     "Arafura Sea",
+     "Timor Sea",
+     "Great Channel",
+     "Bay of Bengal",
+     "Visakhapatnam Port (Vizag) Offshore Approach",
+     "Visakhapatnam Port (Vizag) Berth"
+    ],
+    "corridor_classification": "Prototype Maritime Corridor",
+    "corridor_name": "Australia \u00b7 Torres Strait & Timor Sea Corridor",
+    "description": "Northern coastal route through Coral Sea, Torres Strait, Arafura Sea and Timor Sea.",
+    "destination_port": "Visakhapatnam Port (Vizag)",
+    "distance_nm": 5946.9,
+    "estimated_days": 19.8,
+    "name": "Australia \u00b7 Torres Strait & Timor Sea Corridor \u2192 Visakhapatnam Port (Vizag)",
+    "nav_warning": "Planning and decision-support maritime corridor with verified ocean waypoints. Not for live ship navigation.",
+    "origin_country": "Australia",
+    "origin_port": "Newcastle",
+    "route_id": "AUS-IND-N-02",
+    "service_speed_kn": 12.5,
+    "type": "alternative",
+    "waypoint_count": 14,
+    "waypoints": [
+     [
+      -32.93,
+      151.78
+     ],
+     [
+      -27.0,
+      154.5
+     ],
+     [
+      -20.0,
+      151.0
+     ],
+     [
+      -14.0,
+      146.5
+     ],
+     [
+      -10.5,
+      142.5
+     ],
+     [
+      -9.5,
+      135.0
+     ],
+     [
+      -10.5,
+      126.0
+     ],
+     [
+      -11.5,
+      118.0
+     ],
+     [
+      -8.0,
+      105.0
+     ],
+     [
+      -3.0,
+      97.0
+     ],
+     [
+      5.5,
+      94.5
+     ],
+     [
+      13.5,
+      86.5
+     ],
+     [
+      17.3,
+      83.8
+     ],
+     [
+      17.686,
+      83.218
+     ]
+    ]
+   }
+  ]
+ },
+ "single_voyage_sufficient": false,
+ "vessel_alternative_ports": [
+  "Sagar-Sandheads",
+  "Gangavaram"
+ ],
+ "vessel_beam": 32.2,
+ "vessel_capacity": 80000,
+ "vessel_compatibility_matrix": [
+  {
+   "beam": 28.5,
+   "beam_compatible": true,
+   "capacity": 35000,
+   "compatible": true,
+   "draft": 8.5,
+   "draft_compatible": true,
+   "dwt": 38000,
+   "loa": 180.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Handysize"
+  },
+  {
+   "beam": 32.2,
+   "beam_compatible": true,
+   "capacity": 58000,
+   "compatible": true,
+   "draft": 9.5,
+   "draft_compatible": true,
+   "dwt": 62000,
+   "loa": 195.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Supramax"
+  },
+  {
+   "beam": 32.2,
+   "beam_compatible": true,
+   "capacity": 80000,
+   "compatible": true,
+   "draft": 11.0,
+   "draft_compatible": true,
+   "dwt": 82000,
+   "loa": 228.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Panamax"
+  },
+  {
+   "beam": 45.0,
+   "beam_compatible": true,
+   "capacity": 180000,
+   "compatible": false,
+   "draft": 12.5,
+   "draft_compatible": false,
+   "dwt": 182000,
+   "loa": 292.0,
+   "loa_compatible": false,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel draft (12.5m) exceeds Visakhapatnam Port (Vizag) available draft (11.0m = 11.5m port depth - 0.5m UKC margin) by 1.5m (grounding hazard).",
+    "Vessel LOA (292.0m) exceeds Visakhapatnam Port (Vizag) berth limit (280.0m) by 12.0m (berth overhang risk)."
+   ],
+   "vessel_type": "Capesize"
+  }
+ ],
+ "vessel_draft": 11.0,
+ "vessel_loa": 228.0,
+ "vessel_reason": "Panamax is the maximum dimension vessel permissible at Visakhapatnam (draft limit 11.5m). Cargo volume (100,000 MT) exceeds single-vessel capacity (80,000 MT); 2 consecutive voyages are planned.",
+ "vessel_warning": null,
+ "volatility_percent": 20.66,
+ "voyage_allocations": [
+  {
+   "capacity_utilization_pct": 100.0,
+   "cargo_mt": 80000.0,
+   "vessel_class": "Panamax",
+   "voyage": 1
+  },
+  {
+   "capacity_utilization_pct": 25.0,
+   "cargo_mt": 20000.0,
+   "vessel_class": "Panamax",
+   "voyage": 2
+  }
+ ],
+ "voyages_required": 2
+}

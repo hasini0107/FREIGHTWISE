@@ -1,0 +1,763 @@
+{
+ "action": "MONITOR",
+ "all_suitable_vessels": [
+  {
+   "alternative_ports": [
+    "Sagar-Sandheads",
+    "Gangavaram"
+   ],
+   "beam": 32.2,
+   "capacity": 80000,
+   "compatibility": [
+    {
+     "beam": 28.5,
+     "beam_compatible": true,
+     "capacity": 35000,
+     "compatible": true,
+     "draft": 8.5,
+     "draft_compatible": true,
+     "dwt": 38000,
+     "loa": 180.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Handysize"
+    },
+    {
+     "beam": 32.2,
+     "beam_compatible": true,
+     "capacity": 58000,
+     "compatible": true,
+     "draft": 9.5,
+     "draft_compatible": true,
+     "dwt": 62000,
+     "loa": 195.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Supramax"
+    },
+    {
+     "beam": 32.2,
+     "beam_compatible": true,
+     "capacity": 80000,
+     "compatible": true,
+     "draft": 11.0,
+     "draft_compatible": true,
+     "dwt": 82000,
+     "loa": 228.0,
+     "loa_compatible": true,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+     ],
+     "vessel_type": "Panamax"
+    },
+    {
+     "beam": 45.0,
+     "beam_compatible": true,
+     "capacity": 180000,
+     "compatible": false,
+     "draft": 12.5,
+     "draft_compatible": false,
+     "dwt": 182000,
+     "loa": 292.0,
+     "loa_compatible": false,
+     "port_draft_limit": 11.5,
+     "port_max_beam": 45.0,
+     "port_max_loa": 280.0,
+     "reasons": [
+      "Vessel draft (12.5m) exceeds Visakhapatnam Port (Vizag) available draft (11.0m = 11.5m port depth - 0.5m UKC margin) by 1.5m (grounding hazard).",
+      "Vessel LOA (292.0m) exceeds Visakhapatnam Port (Vizag) berth limit (280.0m) by 12.0m (berth overhang risk)."
+     ],
+     "vessel_type": "Capesize"
+    }
+   ],
+   "draft": 11.0,
+   "error": null,
+   "loa": 228.0,
+   "multi_voyage": true,
+   "multi_voyage_note": "Single voyage: NOT SUFFICIENT. Recommended: 2 voyages (Voyage 1: 80,000 MT, Voyage 2: 20,000 MT).",
+   "reason": "Panamax is the maximum dimension vessel permissible at Visakhapatnam (draft limit 11.5m). Cargo volume (100,000 MT) exceeds single-vessel capacity (80,000 MT); 2 consecutive voyages are planned.",
+   "single_voyage_sufficient": false,
+   "suitability_score": 0.8,
+   "vessel_type": "Panamax",
+   "voyage_allocations": [
+    {
+     "capacity_utilization_pct": 100.0,
+     "cargo_mt": 80000.0,
+     "vessel_class": "Panamax",
+     "voyage": 1
+    },
+    {
+     "capacity_utilization_pct": 25.0,
+     "cargo_mt": 20000.0,
+     "vessel_class": "Panamax",
+     "voyage": 2
+    }
+   ],
+   "voyages_required": 2
+  }
+ ],
+ "cargo_qty": 100000.0,
+ "contract_strategy": {
+  "reason": "Market conditions are stable with LOW risk. A multi-voyage or short-term arrangement provides reliable scheduling and rate protection.",
+  "recommended_strategy": "multi_voyage",
+  "strategies": {
+   "medium_term": {
+    "duration": "6 to 12 months",
+    "flexibility": "Low operational flexibility",
+    "name": "Medium-Term Period Charter",
+    "rate_exposure": "Fixed budget predictability",
+    "suitable_for": "Long-term baseline plant consumption with low market volatility",
+    "typical_term": "6-12 months period"
+   },
+   "multi_voyage": {
+    "duration": "3 to 6 months",
+    "flexibility": "High operational certainty",
+    "name": "Contract of Affreightment (COA) / Multi-Voyage",
+    "rate_exposure": "Fixed or collar-indexed rate structure",
+    "suitable_for": "Large cargo volumes (>80,000 MT) requiring scheduled parcel liftoffs",
+    "typical_term": "3-6 consecutive voyages"
+   },
+   "short_term": {
+    "duration": "1 to 3 months",
+    "flexibility": "Moderate",
+    "name": "Short-Term Time Charter",
+    "rate_exposure": "Fixed period hire rate",
+    "suitable_for": "Firming rates with moderate cargo visibility",
+    "typical_term": "30-90 days period"
+   },
+   "spot": {
+    "duration": "1 voyage (prompt)",
+    "flexibility": "High",
+    "name": "Single Voyage Spot Charter",
+    "rate_exposure": "Full spot market exposure",
+    "suitable_for": "Softening rates, one-off surplus parcels, testing new trade routes",
+    "typical_term": "Single voyage fixture"
+   }
+  },
+  "strategy_name": "Contract of Affreightment (COA) / Multi-Voyage"
+ },
+ "contract_type": "short_term",
+ "cost_breakdown": {
+  "bunker_cost": 2500000.0,
+  "cost_per_mt": 74.41,
+  "freight_cost": 4941000.0,
+  "total_cost": 7441000.0
+ },
+ "current_rate": 51.18,
+ "data_source_metadata": {
+  "data_source": "SIMULATED_BENCHMARK",
+  "description": "Modeled after Baltic Exchange Route benchmark characteristics."
+ },
+ "decision_label": "MONITOR",
+ "destination_port": "Visakhapatnam",
+ "forecast": {
+  "confidence": 80.0,
+  "expected_change_percent": -3.45,
+  "forecast_series": [
+   {
+    "daily_delta": 0.03,
+    "daily_delta_pct": 0.07,
+    "date": "2026-10-01",
+    "day": 1,
+    "is_model_checkpoint": false,
+    "lower": 49.41,
+    "model_horizon": null,
+    "rate": 51.21,
+    "upper": 53.01
+   },
+   {
+    "daily_delta": 0.07,
+    "daily_delta_pct": 0.14,
+    "date": "2026-10-02",
+    "day": 2,
+    "is_model_checkpoint": false,
+    "lower": 47.65,
+    "model_horizon": null,
+    "rate": 51.25,
+    "upper": 54.84
+   },
+   {
+    "daily_delta": 0.1,
+    "daily_delta_pct": 0.2,
+    "date": "2026-10-03",
+    "day": 3,
+    "is_model_checkpoint": false,
+    "lower": 45.88,
+    "model_horizon": null,
+    "rate": 51.28,
+    "upper": 56.68
+   },
+   {
+    "daily_delta": 0.14,
+    "daily_delta_pct": 0.27,
+    "date": "2026-10-04",
+    "day": 4,
+    "is_model_checkpoint": false,
+    "lower": 44.12,
+    "model_horizon": null,
+    "rate": 51.31,
+    "upper": 58.51
+   },
+   {
+    "daily_delta": 0.17,
+    "daily_delta_pct": 0.34,
+    "date": "2026-10-05",
+    "day": 5,
+    "is_model_checkpoint": false,
+    "lower": 42.36,
+    "model_horizon": null,
+    "rate": 51.35,
+    "upper": 60.34
+   },
+   {
+    "daily_delta": 0.21,
+    "daily_delta_pct": 0.41,
+    "date": "2026-10-06",
+    "day": 6,
+    "is_model_checkpoint": false,
+    "lower": 40.59,
+    "model_horizon": null,
+    "rate": 51.38,
+    "upper": 62.17
+   },
+   {
+    "daily_delta": 0.24,
+    "daily_delta_pct": 0.47,
+    "date": "2026-10-07",
+    "day": 7,
+    "is_model_checkpoint": true,
+    "lower": 38.83,
+    "model_horizon": 7,
+    "rate": 51.42,
+    "upper": 64.01
+   },
+   {
+    "daily_delta": -0.01,
+    "daily_delta_pct": -0.02,
+    "date": "2026-10-08",
+    "day": 8,
+    "is_model_checkpoint": false,
+    "lower": 38.43,
+    "model_horizon": null,
+    "rate": 51.17,
+    "upper": 63.9
+   },
+   {
+    "daily_delta": -0.26,
+    "daily_delta_pct": -0.51,
+    "date": "2026-10-09",
+    "day": 9,
+    "is_model_checkpoint": false,
+    "lower": 38.03,
+    "model_horizon": null,
+    "rate": 50.92,
+    "upper": 63.8
+   },
+   {
+    "daily_delta": -0.51,
+    "daily_delta_pct": -1.0,
+    "date": "2026-10-10",
+    "day": 10,
+    "is_model_checkpoint": false,
+    "lower": 37.63,
+    "model_horizon": null,
+    "rate": 50.67,
+    "upper": 63.7
+   },
+   {
+    "daily_delta": -0.76,
+    "daily_delta_pct": -1.49,
+    "date": "2026-10-11",
+    "day": 11,
+    "is_model_checkpoint": false,
+    "lower": 37.23,
+    "model_horizon": null,
+    "rate": 50.41,
+    "upper": 63.59
+   },
+   {
+    "daily_delta": -1.01,
+    "daily_delta_pct": -1.98,
+    "date": "2026-10-12",
+    "day": 12,
+    "is_model_checkpoint": false,
+    "lower": 36.84,
+    "model_horizon": null,
+    "rate": 50.16,
+    "upper": 63.49
+   },
+   {
+    "daily_delta": -1.26,
+    "daily_delta_pct": -2.47,
+    "date": "2026-10-13",
+    "day": 13,
+    "is_model_checkpoint": false,
+    "lower": 36.44,
+    "model_horizon": null,
+    "rate": 49.91,
+    "upper": 63.39
+   },
+   {
+    "daily_delta": -1.51,
+    "daily_delta_pct": -2.96,
+    "date": "2026-10-14",
+    "day": 14,
+    "is_model_checkpoint": false,
+    "lower": 36.04,
+    "model_horizon": null,
+    "rate": 49.66,
+    "upper": 63.28
+   },
+   {
+    "daily_delta": -1.76,
+    "daily_delta_pct": -3.45,
+    "date": "2026-10-15",
+    "day": 15,
+    "is_model_checkpoint": true,
+    "lower": 35.64,
+    "model_horizon": 15,
+    "rate": 49.41,
+    "upper": 63.18
+   }
+  ],
+  "horizon_days": 15,
+  "lower_bound": 35.64,
+  "market_level": 51.18,
+  "prediction": 49.41,
+  "spot_rate": 51.37,
+  "upper_bound": 63.18
+ },
+ "idle_scenario": {
+  "action": "CONSECUTIVE FIXTURE",
+  "explanation": "Market conditions are balanced. Recommendation: Secure back-to-back voyage charters to eliminate turnaround idle time between discharge and next loading laycan.",
+  "strategy": "Back-to-Back Consecutive Fixtures"
+ },
+ "is_urgent": false,
+ "laycan_flexibility_days": 15,
+ "market_entry": {
+  "action": "MONITOR",
+  "decision_confidence": 0.4239,
+  "decision_horizon_days": 15,
+  "decision_label": "MONITOR",
+  "decision_probabilities": {
+   "MONITOR": 0.315,
+   "SECURE TONNAGE": 0.2611,
+   "WAIT": 0.4239
+  },
+  "decision_source": "ml_decision_model",
+  "deferral_cost_pct": 0.401,
+  "direction": "STABLE",
+  "effective_horizon_days": 15,
+  "expected_change_model_pct": -1.1,
+  "expected_change_percent": -3.45,
+  "explanation": "The decision model leans WAIT but the margin between outcomes is too small to trust (WAIT 42% \u00b7 MONITOR 32% \u00b7 CHARTER NOW 26%). Historically, calls this weak were right only about half the time, so the honest recommendation is to keep a standard schedule and re-assess as new rate prints arrive.",
+  "forecast_conflict": false,
+  "forecast_horizon_days": 15,
+  "limitations": [
+   "ML decision model out-of-sample accuracy 68.4% (majority-class baseline 41.1%); trained on simulated benchmark data.",
+   "Decision-support recommendation based on time-series forecast models and port constraints.",
+   "Market conditions may be impacted by unpredicted geopolitical events, weather disruptions, or bunker price shocks.",
+   "Always consult fixture reports and operational laycan requirements before executing binding charter parties."
+  ],
+  "model_call": "WAIT",
+  "model_drivers": [
+   {
+    "description": "7-day market level is 3.3% above the 30-day average",
+    "factor": "m7_vs_m30",
+    "weight": 1.379
+   },
+   {
+    "description": "Calendar position in the annual freight cycle favours this call",
+    "factor": "seasonal_phase",
+    "weight": 0.977
+   },
+   {
+    "description": "7-day market level has moved up 9.2% over the last 14 days",
+    "factor": "mom14",
+    "weight": 0.144
+   }
+  ],
+  "model_evidence": {
+   "blocked_cv": {
+    "accuracy_pct": 68.4,
+    "avg_saving_vs_fix_now_pct": {
+     "always_monitor": 0.26,
+     "always_secure": 0.0,
+     "always_wait": 0.51,
+     "hindsight_oracle": 3.03,
+     "model": 2.58
+    },
+    "decisive_call_share_pct": 82.7,
+    "hindsight_class_share_pct": {
+     "MONITOR": 26.5,
+     "SECURE TONNAGE": 32.4,
+     "WAIT": 41.1
+    },
+    "log_loss": 0.747,
+    "macro_f1": 0.642,
+    "majority_class_accuracy_pct": 41.1,
+    "samples": 3204,
+    "wrong_direction_rate_pct": 7.0
+   },
+   "forward_holdout": {
+    "accuracy_pct": 72.6,
+    "avg_saving_vs_fix_now_pct": {
+     "always_monitor": 1.88,
+     "always_secure": 0.0,
+     "always_wait": 3.76,
+     "hindsight_oracle": 4.82,
+     "model": 4.38
+    },
+    "decisive_call_share_pct": 90.8,
+    "hindsight_class_share_pct": {
+     "MONITOR": 19.6,
+     "SECURE TONNAGE": 18.1,
+     "WAIT": 62.3
+    },
+    "log_loss": 0.653,
+    "macro_f1": 0.574,
+    "majority_class_accuracy_pct": 18.1,
+    "samples": 642,
+    "window": "2026-06-01 to 2026-09-15",
+    "wrong_direction_rate_pct": 7.7
+   },
+   "method": "6-block time-series cross-validation over all seasons with a 16-day purge gap either side of each held-out block; blend weight and confidence threshold chosen on out-of-fold predictions",
+   "trained_through": "2026-09-30"
+  },
+  "operational_constraints": [
+   "Standard laycan planning applies."
+  ],
+  "primary_reasons": [
+   "Signal strength is WEAK: abstaining rather than forcing a timing call.",
+   "7-day market level is 3.3% above the 30-day average",
+   "Calendar position in the annual freight cycle favours this call",
+   "7-day market level has moved up 9.2% over the last 14 days"
+  ],
+  "probability_margin": 0.1089,
+  "requested_horizon_days": 15,
+  "risk_score": 21.5,
+  "route_reliability": {
+   "accuracy_pct": 68.2,
+   "oracle_saving_pct": 3.18,
+   "reliability": "HIGH",
+   "saving_pct": 2.68,
+   "share_of_oracle_pct": 84.3,
+   "wrong_direction_rate_pct": 6.5
+  },
+  "safety_gate": "weak_signal",
+  "signal": "MONITOR",
+  "signal_strength": "WEAK",
+  "title": "MONITOR \u2014 Insufficient Signal"
+ },
+ "multi_voyage_note": "Single voyage: NOT SUFFICIENT. Recommended: 2 voyages (Voyage 1: 80,000 MT, Voyage 2: 20,000 MT).",
+ "multi_voyage_required": true,
+ "origin": "Mozambique",
+ "port_availability": {
+  "availability_score": 74.6,
+  "berth_occupancy_percent": 72.0,
+  "draft_clearance_m": 0.5,
+  "estimated_waiting_days": 0.25,
+  "is_compatible": true,
+  "port": "Visakhapatnam",
+  "port_risk": 25.4,
+  "probability_of_waiting_percent": 25.4
+ },
+ "recommended_vessel": "Panamax",
+ "risk_assessment": {
+  "demand_risk": 0.0,
+  "forecast_risk": 24.2,
+  "level": "LOW",
+  "methodology": "Weighted Composite Maritime Risk Index (Forecast Uncertainty, Historical Volatility, Port Congestion, Demand Variance)",
+  "overall_risk": 21.5,
+  "port_risk": 25.4,
+  "volatility_risk": 22.1
+ },
+ "route": "S11",
+ "sea_routes": {
+  "destination": "Visakhapatnam",
+  "destination_coords": [
+   17.686,
+   83.218
+  ],
+  "destination_port": "Visakhapatnam Port (Vizag)",
+  "disclaimer": "Prototype Maritime Corridor \u2014 Verified ocean routing avoiding landmasses. Real AIS integration planned for production.",
+  "origin": "Mozambique",
+  "origin_coords": [
+   -14.55,
+   40.67
+  ],
+  "origin_port": "Nacala",
+  "port_specs": {
+   "capacity": 250000,
+   "draft": 11.5,
+   "lat": 17.686,
+   "lon": 83.218,
+   "max_beam": 45.0,
+   "max_loa": 280.0,
+   "port": "Visakhapatnam Port (Vizag)",
+   "state": "Andhra Pradesh"
+  },
+  "route_count": 2,
+  "routes": [
+   {
+    "checkpoints": [
+     "Nacala Loading",
+     "Mozambique Channel",
+     "West Indian Ocean",
+     "Equator Crossing",
+     "South of Sri Lanka",
+     "Bay of Bengal",
+     "Visakhapatnam Port (Vizag) Offshore Approach",
+     "Visakhapatnam Port (Vizag) Berth"
+    ],
+    "corridor_classification": "Prototype Maritime Corridor",
+    "corridor_name": "Mozambique \u00b7 Mozambique Channel & Indian Ocean Corridor",
+    "description": "Direct northbound passage through Mozambique Channel into Western Indian Ocean and around Sri Lanka.",
+    "destination_port": "Visakhapatnam Port (Vizag)",
+    "distance_nm": 3744.0,
+    "estimated_days": 12.5,
+    "name": "Mozambique \u00b7 Mozambique Channel & Indian Ocean Corridor \u2192 Visakhapatnam Port (Vizag)",
+    "nav_warning": "Planning and decision-support maritime corridor with verified ocean waypoints. Not for live ship navigation.",
+    "origin_country": "Mozambique",
+    "origin_port": "Nacala",
+    "route_id": "MOZ-IND-CH-01",
+    "service_speed_kn": 12.5,
+    "type": "primary",
+    "waypoint_count": 11,
+    "waypoints": [
+     [
+      -14.55,
+      40.67
+     ],
+     [
+      -13.0,
+      42.0
+     ],
+     [
+      -10.0,
+      43.5
+     ],
+     [
+      -5.0,
+      47.0
+     ],
+     [
+      0.0,
+      55.0
+     ],
+     [
+      4.5,
+      68.0
+     ],
+     [
+      5.5,
+      80.5
+     ],
+     [
+      9.0,
+      83.5
+     ],
+     [
+      13.5,
+      86.5
+     ],
+     [
+      17.3,
+      83.8
+     ],
+     [
+      17.686,
+      83.218
+     ]
+    ]
+   },
+   {
+    "checkpoints": [
+     "Nacala",
+     "South Madagascar Passage",
+     "East of Madagascar",
+     "Open Indian Ocean",
+     "Sri Lanka Approach",
+     "Bay of Bengal",
+     "Visakhapatnam Port (Vizag) Offshore Approach",
+     "Visakhapatnam Port (Vizag) Berth"
+    ],
+    "corridor_classification": "Prototype Maritime Corridor",
+    "corridor_name": "Mozambique \u00b7 East Madagascar Open Ocean Corridor",
+    "description": "Open-sea route passing south and east of Madagascar to avoid inshore channel congestion.",
+    "destination_port": "Visakhapatnam Port (Vizag)",
+    "distance_nm": 4708.8,
+    "estimated_days": 15.7,
+    "name": "Mozambique \u00b7 East Madagascar Open Ocean Corridor \u2192 Visakhapatnam Port (Vizag)",
+    "nav_warning": "Planning and decision-support maritime corridor with verified ocean waypoints. Not for live ship navigation.",
+    "origin_country": "Mozambique",
+    "origin_port": "Nacala",
+    "route_id": "MOZ-IND-MAD-02",
+    "service_speed_kn": 12.5,
+    "type": "alternative",
+    "waypoint_count": 11,
+    "waypoints": [
+     [
+      -14.55,
+      40.67
+     ],
+     [
+      -19.0,
+      39.5
+     ],
+     [
+      -26.0,
+      42.0
+     ],
+     [
+      -27.0,
+      49.0
+     ],
+     [
+      -18.0,
+      60.0
+     ],
+     [
+      -6.0,
+      72.0
+     ],
+     [
+      4.0,
+      78.0
+     ],
+     [
+      5.5,
+      80.5
+     ],
+     [
+      13.5,
+      86.5
+     ],
+     [
+      17.3,
+      83.8
+     ],
+     [
+      17.686,
+      83.218
+     ]
+    ]
+   }
+  ]
+ },
+ "single_voyage_sufficient": false,
+ "vessel_alternative_ports": [
+  "Sagar-Sandheads",
+  "Gangavaram"
+ ],
+ "vessel_beam": 32.2,
+ "vessel_capacity": 80000,
+ "vessel_compatibility_matrix": [
+  {
+   "beam": 28.5,
+   "beam_compatible": true,
+   "capacity": 35000,
+   "compatible": true,
+   "draft": 8.5,
+   "draft_compatible": true,
+   "dwt": 38000,
+   "loa": 180.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Handysize"
+  },
+  {
+   "beam": 32.2,
+   "beam_compatible": true,
+   "capacity": 58000,
+   "compatible": true,
+   "draft": 9.5,
+   "draft_compatible": true,
+   "dwt": 62000,
+   "loa": 195.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Supramax"
+  },
+  {
+   "beam": 32.2,
+   "beam_compatible": true,
+   "capacity": 80000,
+   "compatible": true,
+   "draft": 11.0,
+   "draft_compatible": true,
+   "dwt": 82000,
+   "loa": 228.0,
+   "loa_compatible": true,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel dimensions satisfy all physical draft, LOA, and beam constraints with safe under-keel clearance."
+   ],
+   "vessel_type": "Panamax"
+  },
+  {
+   "beam": 45.0,
+   "beam_compatible": true,
+   "capacity": 180000,
+   "compatible": false,
+   "draft": 12.5,
+   "draft_compatible": false,
+   "dwt": 182000,
+   "loa": 292.0,
+   "loa_compatible": false,
+   "port_draft_limit": 11.5,
+   "port_max_beam": 45.0,
+   "port_max_loa": 280.0,
+   "reasons": [
+    "Vessel draft (12.5m) exceeds Visakhapatnam Port (Vizag) available draft (11.0m = 11.5m port depth - 0.5m UKC margin) by 1.5m (grounding hazard).",
+    "Vessel LOA (292.0m) exceeds Visakhapatnam Port (Vizag) berth limit (280.0m) by 12.0m (berth overhang risk)."
+   ],
+   "vessel_type": "Capesize"
+  }
+ ],
+ "vessel_draft": 11.0,
+ "vessel_loa": 228.0,
+ "vessel_reason": "Panamax is the maximum dimension vessel permissible at Visakhapatnam (draft limit 11.5m). Cargo volume (100,000 MT) exceeds single-vessel capacity (80,000 MT); 2 consecutive voyages are planned.",
+ "vessel_warning": null,
+ "volatility_percent": 31.64,
+ "voyage_allocations": [
+  {
+   "capacity_utilization_pct": 100.0,
+   "cargo_mt": 80000.0,
+   "vessel_class": "Panamax",
+   "voyage": 1
+  },
+  {
+   "capacity_utilization_pct": 25.0,
+   "cargo_mt": 20000.0,
+   "vessel_class": "Panamax",
+   "voyage": 2
+  }
+ ],
+ "voyages_required": 2
+}
